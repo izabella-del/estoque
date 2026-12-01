@@ -1,3 +1,243 @@
+
+/* =================================
+   CONTROLE DE ESTOQUE
+   Estilo delicado - Soft Blue
+================================= */
+
+/* CORES E CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: rgb(194, 255, 255);
+    background-color: #EAF1F1;
+    color: #596070;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* MENU DE NAVEGAÇÃO */
+
+nav {
+    background-color: #596070;
+    padding: 18px 35px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 3px 10px rgba(89, 96, 112, 0.12);
+}
+
+nav a {
+    color: #EAF1F1;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #B2CDDF;
+}
+
+nav form {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #EAF1F1;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    background-color: #FFFFFF;
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(89, 96, 112, 0.08);
+}
+
+/* TÍTULOS */
+
+h1 {
+    color: #596070;
+    font-size: 30px;
+    margin-bottom: 22px;
+    font-weight: 600;
+}
+
+h2 {
+    color: #757F99;
+    font-size: 22px;
+    margin: 25px 0 15px;
+    font-weight: 600;
+}
+
+/* LINKS */
+
+a {
+    color: #757F99;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #94A9BE;
+}
+
+/* TABELAS */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #DCE7EE;
+    color: #596070;
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+}
+
+td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #EAF1F1;
+    color: #596070;
+}
+
+tr:hover td {
+    background-color: #F5F8FA;
+}
+
+/* FORMULÁRIOS */
+
+.formulario {
+    background-color: #F5F8FA;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #DCE7EE;
+    margin: 20px 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: #596070;
+    font-weight: 500;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px 13px;
+    margin-bottom: 16px;
+    border: 1px solid #C9D9E6;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    color: #596070;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #94A9BE;
+    box-shadow: 0 0 0 3px rgba(148, 169, 190, 0.18);
+}
+
+/* BOTÕES */
+
+button {
+    background-color: #757F99;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #596070;
+    box-shadow: 0 3px 8px rgba(89, 96, 112, 0.18);
+}
+
+/* SITUAÇÕES DO ESTOQUE */
+
+.baixo {
+    color: #A35C61;
+    background-color: #F8E9EA;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* MENSAGENS DO SISTEMA */
+
+.aviso {
+    padding: 13px 18px;
+    margin: 18px 0;
+    border-radius: 9px;
+}
+
+.sucesso {
+    background-color: #E5F1ED;
+    color: #54796B;
+    border: 1px solid #C9E0D6;
+}
+
+.erro {
+    background-color: #F8E9EA;
+    color: #A35C61;
+    border: 1px solid #EBCFD1;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #757F99;
+    font-size: 13px;
+}
+
+/* ADAPTAÇÃO PARA TELAS MENORES */
+
+@media (max-width: 700px) {
+    nav {
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    nav form {
+        margin-left: 0;
+    }
+
+    main {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 9px;
+    }
 }
